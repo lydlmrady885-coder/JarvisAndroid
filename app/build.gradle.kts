@@ -27,7 +27,7 @@ val hasValidSigningProps = keystorePropsFile.exists().also { exists ->
 
 android {
     namespace = "com.example.myapplication"
-    compileSdk = 33 
+    compileSdk = 36 
     
     // disable linter
     lint {
