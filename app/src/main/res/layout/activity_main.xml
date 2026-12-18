@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?><androidx.constraintlayout.widget.ConstraintLayout
+xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:background="#050B18"
+android:padding="10dp">
+
+<com.google.android.material.appbar.AppBarLayout
+    android:id="@+id/appbar"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:background="#101C32"
+    app:layout_constraintTop_toTopOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="#101C32"
+        app:title="JARVIS  |  مرکز فرماندهی"
+        app:titleTextColor="#55DFFF" />
+
+</com.google.android.material.appbar.AppBarLayout>
+
+<!-- LEFT PANEL -->
+<LinearLayout
+    android:id="@+id/left_panel"
+    android:layout_width="0dp"
+    android:layout_height="0dp"
+    android:layout_marginTop="10dp"
+    android:layout_marginEnd="6dp"
+    android:background="#102039"
+    android:orientation="vertical"
+    android:padding="12dp"
+    app:layout_constraintTop_toBottomOf="@id/appbar"
+    app:layout_constraintBottom_toTopOf="@id/bottom_bar"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toStartOf="@id/center_panel"
+    app:layout_constraintHorizontal_weight="1">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="وضعیت سیستم"
+        android:textColor="#55DFFF"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:text="● هسته مرکزی\n\nآماده به کار"
+        android:textColor="#54F5C2"
+        android:textSize="14sp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:text="پردازنده\nدر حال پایش"
+        android:textColor="#D8E9FF"
+        android:textSize="14sp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="حافظه\nدر حال پایش"
+        android:textColor="#D8E9FF"
+        android:textSize="14sp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:text="شبکه\nآماده اتصال"
+        android:textColor="#D8E9FF"
+        android:textSize="14sp" />
+
+</LinearLayout>
+
+<!-- CENTER CORE -->
+<LinearLayout
+    android:id="@+id/center_panel"
+    android:layout_width="0dp"
+    android:layout_height="0dp"
+    android:layout_marginTop="10dp"
+    android:layout_marginHorizontal="4dp"
+    android:background="#09172B"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="10dp"
+    app:layout_constraintTop_toBottomOf="@id/appbar"
+    app:layout_constraintBottom_toTopOf="@id/bottom_bar"
+    app:layout_constraintStart_toEndOf="@id/left_panel"
+    app:layout_constraintEnd_toStartOf="@id/right_panel"
+    app:layout_constraintHorizontal_weight="1.5">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="J.A.R.V.I.S"
+        android:textColor="#54DFFF"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.15" />
+
+    <TextView
+        android:layout_width="190dp"
+        android:layout_height="190dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/ic_launcher_background"
+        android:gravity="center"
+        android:text="◉"
+        android:textColor="#55E8FF"
+        android:textSize="100sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="سلام رئیس"
+        android:textColor="#FFFFFF"
+        android:textSize="23sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="تمام سامانه‌ها آماده‌اند"
+        android:textColor="#54F5C2"
+        android:textSize="14sp" />
+
+</LinearLayout>
+
+<!-- RIGHT PANEL -->
+<LinearLayout
+    android:id="@+id/right_panel"
+    android:layout_width="0dp"
+    android:layout_height="0dp"
+    android:layout_marginTop="10dp"
+    android:layout_marginStart="6dp"
+    android:background="#102039"
+    android:orientation="vertical"
+    android:padding="12dp"
+    app:layout_constraintTop_toBottomOf="@id/appbar"
+    app:layout_constraintBottom_toTopOf="@id/bottom_bar"
+    app:layout_constraintStart_toEndOf="@id/center_panel"
+    app:layout_constraintEnd_toEndOf="parent"
+    app:layout_constraintHorizontal_weight="1">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="کارگاه جارویز"
+        android:textColor="#55DFFF"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:text="پروژه‌ها\n\n• هسته هوشمند\n\n• ترمینال داخلی\n\n• کنترل سیستم\n\n• امنیت"
+        android:textColor="#D8E9FF"
+        android:textSize="14sp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:text="وضعیت هوش مصنوعی"
+        android:textColor="#55DFFF"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="آماده اتصال"
+        android:textColor="#54F5C2"
+        android:textSize="14sp" />
+
+</LinearLayout>
+
+<!-- BOTTOM BAR -->
+<LinearLayout
+    android:id="@+id/bottom_bar"
+    android:layout_width="0dp"
+    android:layout_height="52dp"
+    android:layout_marginTop="8dp"
+    android:background="#142943"
+    android:gravity="center"
+    android:orientation="horizontal"
+    app:layout_constraintBottom_toBottomOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintEnd_toEndOf="parent">
+
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="خانه"
+        android:textColor="#55DFFF"
+        android:textSize="14sp" />
+
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="کارگاه"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp" />
+
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="هوش مصنوعی"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp" />
+
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="تنظیمات"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp" />
+
+</LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
